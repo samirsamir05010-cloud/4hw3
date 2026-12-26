@@ -1,0 +1,82 @@
+@use "../../app/styles/variables" as *;
+
+.banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1200px;
+  min-height: 530px;
+  margin: 48px auto 0;
+  background-color: $color-primary;
+}
+
+.image {
+  min-height: 530px;
+  overflow: hidden;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(36px, 6vw, 88px);
+  color: $color-white;
+
+  h1 {
+    max-width: 500px;
+    margin-bottom: 20px;
+    font-size: clamp(36px, 4vw, 56px);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  p {
+    max-width: 440px;
+    margin-bottom: 35px;
+    font-size: 18px;
+    line-height: 1.7;
+  }
+
+  button {
+    padding: 16px 28px;
+    border: 0;
+    background-color: $color-white;
+    color: $color-primary;
+    font: inherit;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 160ms ease;
+
+    &:hover {
+      background-color: $color-hover;
+    }
+
+    &:focus-visible {
+      outline: 3px solid $color-white;
+      outline-offset: 4px;
+    }
+  }
+}
+
+@media (max-width: 760px) {
+  .banner {
+    grid-template-columns: 1fr;
+    margin: 24px 16px 0;
+  }
+
+  .image {
+    min-height: 0;
+    aspect-ratio: 1.15;
+  }
+
+  .content {
+    padding: 36px 28px;
+  }
+}

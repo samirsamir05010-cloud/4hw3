@@ -1,0 +1,55 @@
+@use "../../app/styles/variables" as *;
+
+.banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(40px, 8vw, 110px);
+  max-width: 1200px;
+  margin: 110px auto 120px;
+  padding: 0 24px;
+}
+
+.image {
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.03;
+    object-fit: cover;
+  }
+}
+
+.content {
+  h2 {
+    margin-bottom: 20px;
+    color: $color-primary;
+    font-size: clamp(32px, 3vw, 40px);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+}
+
+.description {
+  margin-bottom: 36px;
+  color: $color-text;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.features {
+  display: grid;
+  gap: 28px;
+}
+
+@media (max-width: 760px) {
+  .banner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin: 64px auto 72px;
+    padding: 0 16px;
+  }
+
+  .description {
+    margin-bottom: 28px;
+  }
+}

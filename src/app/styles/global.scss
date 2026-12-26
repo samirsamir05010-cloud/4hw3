@@ -1,0 +1,14 @@
+@use "./variables" as *;
+@use "./reset";
+
+body {
+  background-color: $color-white;
+  color: $color-text;
+  font-family: $font-family-base;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button {
+  color: inherit;
+}
